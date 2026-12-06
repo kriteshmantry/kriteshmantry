@@ -2,7 +2,8 @@ name: Contribution Snake
 
 on:
   schedule:
-    - cron: "0 * * * *" # hourly, so the snake tracks the latest contribution graph
+    # GitHub drops/delays scheduled runs at :00, so use off-peak minutes, several per hour
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

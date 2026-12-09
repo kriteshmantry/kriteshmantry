@@ -1,15 +1,12 @@
-<!-- Header -->
+<!-- The board art in assets/ is generated. To change it, edit scripts/build_assets.py and run: python3 scripts/build_assets.py -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:7aa2f7,100:bb9af7&height=220&section=header&text=Kritesh%20Mantry&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="Kritesh Mantry" width="100%" />
+  <img src="assets/hero.svg" width="100%" alt="Kritesh Mantry. A circuit board powers up: data clocks in over SPI, a driver chip fans it out, and a 16-segment LED display decodes the name one character at a time." />
 </p>
 
-<h1 align="center">Hi there, I'm Kritesh Mantry 👋</h1>
-<h3 align="center">AI Architecture Enthusiast | B.Tech in Artificial Intelligence @ NIT Rourkela</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=620&lines=Bridging+ML+Models+%26+Scalable+Architectures;Building+Intelligent+%26+Efficient+Systems;Optimizing+Data+Structures+%26+Algorithms;Crafting+Responsive+Glassmorphism+Frontends" alt="Typing SVG" />
-  </a>
+  I design the systems that carry machine-learning models out of notebooks and into fast, dependable software.<br/>
+  B.Tech in Artificial Intelligence at NIT Rourkela.
 </p>
 
 <p align="center">
@@ -25,24 +22,20 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kriteshmantry&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=kriteshmantry&label=Profile%20Views&color=14482f&style=flat" alt="Profile views" />
   <a href="https://github.com/kriteshmantry?tab=followers">
-    <img src="https://img.shields.io/github/followers/kriteshmantry?label=Followers&style=flat&color=7aa2f7&logo=github" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/kriteshmantry?label=Followers&style=flat&color=14482f&logo=github" alt="GitHub followers" />
   </a>
 </p>
 
----
+## About me
 
-## 🚀 About Me
-
-<img align="right" src="https://skillicons.dev/icons?i=py,cpp,react,astro&perline=2&theme=dark" alt="Favourite tools" width="140" />
-
-- 🔭 I'm currently working on **local LLM deployments**, **workflow automation**, and **progressive web apps**.
-- 🧠 I love designing the architecture that turns ML models into **fast, reliable, scalable systems**.
-- 🌱 I'm deeply focused on **Data Structures & Algorithms** and **Digital Logic Design**.
-- 🎨 I also enjoy **UI/UX design** and crafting responsive, **glassmorphism-inspired** frontends.
-- 💬 Ask me about **self-hosted AI**, **automation pipelines**, or **frontend craft**.
-- ⚡ Fun fact: when I'm taking a break from code, you'll find me building **redstone contraptions** in Minecraft or grinding **1v1 arenas** in CS2.
+- I'm working on **local LLM deployments**, **workflow automation** and **progressive web apps**.
+- The part I love is the architecture: turning a model into a system that is **fast, reliable and ready to scale**.
+- I'm sharpening **data structures and algorithms** and **digital logic design**, which is why everything on this page is drawn as a circuit board.
+- I care about the interface too, especially responsive, **glassmorphism-inspired** frontends.
+- Ask me about **self-hosted AI**, **automation pipelines** or **frontend craft**.
+- Away from code I build **redstone contraptions** in Minecraft (there's one at the bottom of this page) and grind **1v1 arenas** in CS2.
 
 ```python
 class KriteshMantry:
@@ -56,41 +49,21 @@ class KriteshMantry:
         return "Make it work, make it fast, make it beautiful."
 ```
 
----
+## From model to product
 
-## 💻 Tech Stack & Tools
+The kind of system I like building end to end: a model trained and quantized in Python, served on local hardware with Ollama, wired into real workflows with n8n, and shipped as a PWA. What people do with it loops back to the start.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,astro,react,tailwind,figma,git,github,vscode,linux&theme=dark" alt="Tech stack" />
+  <img src="assets/pipeline.svg" width="100%" alt="Four chips on a circuit board, wired left to right: Python to train and quantize, Ollama to serve locally, n8n to automate, and Astro with React to ship as a PWA. Data hops from chip to chip and a feedback line runs back to the start." />
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <h3>👨‍💻 Languages</h3>
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h3>🎨 Frontend & Design</h3>
-      <img src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" /><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /><br/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /><br/>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-    </td>
-    <td align="center" width="33%" valign="top">
-      <h3>🤖 AI, Automation & Hardware</h3>
-      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /><br/>
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /><br/>
-      <img src="https://img.shields.io/badge/Xilinx_Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="Xilinx Vivado" />
-    </td>
-  </tr>
-</table>
+## Stack
 
----
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="A chip pinout of my tools. Languages: C++, Python, JavaScript. Frontend: Astro, React, Tailwind CSS. Self-hosting: Ollama, n8n, Linux. Hardware and design: Xilinx Vivado, Figma. Everyday: Git, VS Code." />
+</p>
 
-## 🐍 Contribution Snake
+## Contribution snake
 
 <p align="center">
 <picture>
@@ -100,16 +73,10 @@ class KriteshMantry:
 </picture>
 </p>
 
----
+## Let's connect
 
-## 🤝 Let's Connect
+I'm always up for conversations about **AI systems**, **automation** and **clean, beautiful interfaces**. Reach out on [LinkedIn](https://www.linkedin.com/in/kriteshmantry) or [X](https://x.com/kriteshmantry), and let's build something great together.
 
 <p align="center">
-  I'm always up for conversations about <b>AI systems</b>, <b>automation</b>, and <b>clean, beautiful interfaces</b>.<br/>
-  Reach out on <a href="https://www.linkedin.com/in/kriteshmantry">LinkedIn</a> or <a href="https://x.com/kriteshmantry">X</a> — let's build something great together! 🚀
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:0e75b6&height=120&section=footer" alt="Footer" width="100%" />
+  <img src="assets/redstone.svg" width="100%" alt="Pixel art of a redstone circuit seen from above: a lever is thrown, the dust lights block by block and dims as the signal weakens, a repeater restores it, and a redstone lamp switches on." />
 </p>

@@ -1,0 +1,52 @@
+{
+  "username": "kriteshmantry",
+  "fullName": "Kritesh Mantry",
+  "headerName": "KRITESH",
+  "role": "AI architecture enthusiast",
+  "location": "Rourkela, India",
+  "avatar": "avatar.jpg",
+  "avatarCrop": null,
+
+  "about": [
+    { "message": "feat: local LLM deployments, automation and PWAs", "date": "now" },
+    { "message": "learn: data structures, algorithms and digital logic design", "date": "this week" },
+    { "message": "style: responsive, glassmorphism-inspired frontends", "date": "always" },
+    { "message": "init: B.Tech in Artificial Intelligence @ NIT Rourkela", "date": "day one" }
+  ],
+
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Astro", "icon": "astro" },
+    { "name": "React", "icon": "react" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "n8n", "icon": "n8n" },
+    { "name": "Vivado", "icon": "amd" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": null, "iconText": "</>" }
+  ],
+
+  "projects": [],
+
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/kriteshmantry", "icon": null, "iconText": "in" },
+    { "label": "X", "url": "https://x.com/kriteshmantry", "icon": "x" },
+    { "label": "GitHub", "url": "https://github.com/kriteshmantry", "icon": "github" }
+  ],
+
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "text2": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "text2": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

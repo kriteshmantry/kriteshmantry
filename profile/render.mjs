@@ -280,14 +280,28 @@ async function faceGrid() {
   const at = (x, y) => px[y * 40 + x];
   const corners = [[0, 0], [39, 0], [0, 39], [39, 39], [1, 1], [38, 1]].map(([x, y]) => at(x, y));
   const bg = corners.reduce((a, b) => a + b, 0) / corners.length;
-  const isBg = (v) => bg > 150 && v >= bg - 22;
-  const fg = [...px].filter((v) => !isBg(v)).sort((a, b) => a - b);
+  // A busy background can't be told apart by brightness, so avatarMask can trace the head
+  // instead: a polygon of [x, y] points from 0 to 1 across the cropped photo. Cells outside
+  // it are background. Without a mask, a plain, light background is found by brightness.
+  const mask = config.avatarMask;
+  const inside = (px_, py_) => {
+    let hit = false;
+    for (let a = 0, b = mask.length - 1; a < mask.length; b = a++) {
+      const [xa, ya] = mask[a];
+      const [xb, yb] = mask[b];
+      if (ya > py_ !== yb > py_ && px_ < ((xb - xa) * (py_ - ya)) / (yb - ya) + xa) hit = !hit;
+    }
+    return hit;
+  };
+  const isBg = (v, i) =>
+    mask ? !inside(((i % 40) + 0.5) / 40, (Math.floor(i / 40) + 0.5) / 40) : bg > 150 && v >= bg - 22;
+  const fg = [...px].filter((v, i) => !isBg(v, i)).sort((a, b) => a - b);
   const cut = (q) => fg[Math.min(fg.length - 1, Math.floor(q * fg.length))] ?? 255;
   const edges = [1, 2, 3, 4, 5, 6].map((k) => cut(k / 7));
   return Array.from({ length: 40 }, (_, y) =>
     Array.from({ length: 40 }, (_, x) => {
       const v = at(x, y);
-      if (isBg(v)) return null;
+      if (isBg(v, y * 40 + x)) return null;
       return edges.filter((e) => v >= e).length;
     }),
   );
